@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences
+GET,/benchmark/async,HTTPError('500 Server Error: Internal Server Error for url: /benchmark/async'),1
+GET,/benchmark/async,"ConnectionResetError(104, 'Connection reset by peer')",1

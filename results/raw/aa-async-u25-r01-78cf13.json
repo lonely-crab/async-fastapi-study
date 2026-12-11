@@ -1,0 +1,61 @@
+{
+  "run_id": "aa-async-u25-r01-78cf13",
+  "profile": "aa",
+  "variant": "async",
+  "users": 25,
+  "spawn_rate_per_second": 13,
+  "repetition": 1,
+  "delay_ms": 50,
+  "warmup_seconds": 5,
+  "duration_seconds": 10,
+  "random_seed": 20261207,
+  "aa_group": "A",
+  "started_at_utc": "2026-12-07T15:30:31.660383+00:00",
+  "host": {
+    "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M3",
+    "physical_cpu_count": 8,
+    "host_memory_bytes": 17179869184,
+    "python": "3.14.3",
+    "docker_cpus": 8,
+    "docker_memory_bytes": 8217341952,
+    "docker_version": "29.2.1"
+  },
+  "git": {
+    "commit": "uncommitted",
+    "dirty": true
+  },
+  "images": [
+    {
+      "ID": "sha256:66ef4144284b721934a59262ce61071eb6df1e202f79c23b1b85ab783afda332",
+      "ContainerName": "async-fastapi-study-dependency-1",
+      "Repository": "async-fastapi-study-dependency",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267766939,
+      "Created": "2026-12-07T15:28:15.646382086Z",
+      "LastTagTime": "2026-12-07T15:30:25.696822757Z"
+    },
+    {
+      "ID": "sha256:5543dc2868d415f620656f5fe31b6f7956c47f6d5b98df634eba8a385687ddc7",
+      "ContainerName": "async-fastapi-study-sut-1",
+      "Repository": "async-fastapi-study-sut",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267766932,
+      "Created": "2026-12-07T15:28:15.646382086Z",
+      "LastTagTime": "2026-12-07T15:30:25.697531924Z"
+    }
+  ],
+  "load_generator_cpu_max_percent": 27.57,
+  "metrics": {
+    "stats_file": "aa-async-u25-r01-78cf13_stats.csv",
+    "requests": 3281.0,
+    "failures": 0.0,
+    "p50_ms": 56.0,
+    "p95_ms": 99.0,
+    "mean_ms": 65.33273157109207,
+    "max_ms": 681.8344169878401,
+    "rps": 360.5093307434002
+  }
+}

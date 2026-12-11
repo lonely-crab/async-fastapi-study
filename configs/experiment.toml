@@ -1,0 +1,25 @@
+[experiment]
+name = "fastapi-sync-vs-async-io"
+seed = 20261207
+delay_ms = 50
+
+[full]
+variants = ["sync", "async"]
+users = [10, 25, 50]
+repetitions = 10
+warmup_seconds = 5
+duration_seconds = 15
+
+[aa]
+variant = "async"
+users = 25
+repetitions = 10
+warmup_seconds = 5
+duration_seconds = 10
+
+[demo]
+variants = ["sync", "async"]
+users = [10, 25, 50]
+repetitions = 1
+warmup_seconds = 2
+duration_seconds = 8

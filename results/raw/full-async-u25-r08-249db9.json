@@ -1,0 +1,69 @@
+{
+  "run_id": "full-async-u25-r08-249db9",
+  "profile": "full",
+  "variant": "async",
+  "users": 25,
+  "spawn_rate_per_second": 13,
+  "repetition": 8,
+  "design_version": "blocked-paired-v3",
+  "block_id": "u25-r08",
+  "sequence_index": 4,
+  "delay_ms": 50,
+  "warmup_seconds": 5,
+  "duration_seconds": 15,
+  "random_seed": 20261207,
+  "aa_group": null,
+  "started_at_utc": "2026-12-07T16:50:44.637395+00:00",
+  "host": {
+    "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M3",
+    "physical_cpu_count": 8,
+    "host_memory_bytes": 17179869184,
+    "python": "3.14.3",
+    "docker_cpus": 8,
+    "docker_memory_bytes": 8217341952,
+    "docker_version": "29.2.1"
+  },
+  "git": {
+    "commit": "uncommitted",
+    "dirty": true
+  },
+  "images": [
+    {
+      "ID": "sha256:4b43eabd5521be8a5e55075b98d5c318b94ac4a942975402eecdd29b9741281f",
+      "ContainerName": "async-fastapi-study-dependency-1",
+      "Repository": "async-fastapi-study-dependency",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771028,
+      "Created": "2026-12-07T16:38:30.935515176Z",
+      "LastTagTime": "2026-12-07T16:49:15.412227043Z"
+    },
+    {
+      "ID": "sha256:4f7c9e37285230f3af609955f8ec8273eeef6200a297fb6ba84aa70e1621c0ad",
+      "ContainerName": "async-fastapi-study-sut-1",
+      "Repository": "async-fastapi-study-sut",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771021,
+      "Created": "2026-12-07T16:38:30.935515176Z",
+      "LastTagTime": "2026-12-07T16:49:15.412698543Z"
+    }
+  ],
+  "resource_cpu_max_percent": {
+    "load_generator": 22.46,
+    "sut": 59.95,
+    "dependency": 21.46
+  },
+  "load_generator_cpu_max_percent": 22.46,
+  "metrics": {
+    "stats_file": "full-async-u25-r08-249db9_stats.csv",
+    "requests": 5903.0,
+    "failures": 0.0,
+    "p50_ms": 55.0,
+    "p95_ms": 72.0,
+    "mean_ms": 57.229569463352206,
+    "max_ms": 108.11808300786652,
+    "rps": 420.7220730696665
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "batch_id": "demo-20261207T194824-f5e947",
+  "run_id": "demo-sync-u50-r01-a1d512",
+  "profile": "demo",
+  "variant": "sync",
+  "users": 50,
+  "spawn_rate_per_second": 25,
+  "repetition": 1,
+  "design_version": "blocked-paired-v3",
+  "block_id": "u50-r01",
+  "sequence_index": 5,
+  "delay_ms": 50,
+  "warmup_seconds": 2,
+  "duration_seconds": 8,
+  "random_seed": 20261207,
+  "aa_group": null,
+  "started_at_utc": "2026-12-07T19:49:45.900020+00:00",
+  "host": {
+    "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M3",
+    "physical_cpu_count": 8,
+    "host_memory_bytes": 17179869184,
+    "python": "3.14.3",
+    "docker_cpus": 8,
+    "docker_memory_bytes": 8217341952,
+    "docker_version": "29.2.1"
+  },
+  "git": {
+    "commit": "uncommitted",
+    "dirty": true
+  },
+  "images": [
+    {
+      "ID": "sha256:e40887a61a6d26e0b762acc419fe95300ea50ef35c010317549c58a751a7c9f3",
+      "ContainerName": "async-fastapi-study-dependency-1",
+      "Repository": "async-fastapi-study-dependency",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771930,
+      "Created": "2026-12-07T17:43:18.335504002Z",
+      "LastTagTime": "2026-12-07T18:57:22.522394712Z"
+    },
+    {
+      "ID": "sha256:07d529d886fcab9c6e44b7c9f61ab32390328c5767910c4bd991063668fcaf14",
+      "ContainerName": "async-fastapi-study-sut-1",
+      "Repository": "async-fastapi-study-sut",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771923,
+      "Created": "2026-12-07T17:43:18.335504002Z",
+      "LastTagTime": "2026-12-07T18:57:22.523015087Z"
+    }
+  ],
+  "resource_cpu_max_percent": {
+    "load_generator": 38.29,
+    "sut": 116.22,
+    "dependency": 37.5
+  },
+  "load_generator_cpu_max_percent": 38.29,
+  "metrics": {
+    "stats_file": "demo-sync-u50-r01-a1d512_stats.csv",
+    "requests": 1941.0,
+    "failures": 0.0,
+    "p50_ms": 140.0,
+    "p95_ms": 350.0,
+    "mean_ms": 164.56057551873025,
+    "max_ms": 706.5905419876799,
+    "rps": 277.01619078411585
+  }
+}
