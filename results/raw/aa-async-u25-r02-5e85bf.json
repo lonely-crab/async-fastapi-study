@@ -1,0 +1,70 @@
+{
+  "batch_id": "aa-20261211T090118-4bbdd8",
+  "run_id": "aa-async-u25-r02-5e85bf",
+  "profile": "aa",
+  "variant": "async",
+  "users": 25,
+  "spawn_rate_per_second": 13,
+  "repetition": 2,
+  "design_version": "blocked-paired-v3",
+  "block_id": null,
+  "sequence_index": 2,
+  "delay_ms": 50,
+  "warmup_seconds": 5,
+  "duration_seconds": 10,
+  "random_seed": 20261207,
+  "aa_group": "A",
+  "started_at_utc": "2026-12-11T09:01:41.159215+00:00",
+  "host": {
+    "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M3",
+    "physical_cpu_count": 8,
+    "host_memory_bytes": 17179869184,
+    "python": "3.14.3",
+    "docker_cpus": 8,
+    "docker_memory_bytes": 8217341952,
+    "docker_version": "29.2.1"
+  },
+  "git": {
+    "commit": "35604d1e4063768ac28737f7a82478291556fa51",
+    "dirty": false
+  },
+  "images": [
+    {
+      "ID": "sha256:df36e73c82db4ced860029c4774aca5c5a43c0dfa992db08a9f1d1b3dbfe2284",
+      "ContainerName": "async-fastapi-study-sut-1",
+      "Repository": "async-fastapi-study-sut",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771923,
+      "Created": "2026-12-07T17:43:18.335504002Z",
+      "LastTagTime": "2026-12-11T09:01:14.184392583Z"
+    },
+    {
+      "ID": "sha256:425079f085f73c64c5fa1f5ffda4fa063ff7f4c146d75c0ad91bda9c76fe5400",
+      "ContainerName": "async-fastapi-study-dependency-1",
+      "Repository": "async-fastapi-study-dependency",
+      "Tag": "latest",
+      "Platform": "linux/arm64",
+      "Size": 267771930,
+      "Created": "2026-12-07T17:43:18.335504002Z",
+      "LastTagTime": "2026-12-11T09:01:14.18555875Z"
+    }
+  ],
+  "resource_cpu_max_percent": {
+    "load_generator": 20.95,
+    "sut": 49.39,
+    "dependency": 11.28
+  },
+  "load_generator_cpu_max_percent": 20.95,
+  "metrics": {
+    "stats_file": "aa-async-u25-r02-5e85bf_stats.csv",
+    "requests": 3815.0,
+    "failures": 0.0,
+    "p50_ms": 54.0,
+    "p95_ms": 66.0,
+    "mean_ms": 55.65016408020104,
+    "max_ms": 103.6993750021793,
+    "rps": 423.8578985055321
+  }
+}

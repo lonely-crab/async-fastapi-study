@@ -1,27 +1,27 @@
 {
   "n_runs": 10,
   "group_a_runs_ms": [
-    75.0,
-    68.0,
-    69.0,
-    69.0,
-    77.0
+    64.0,
+    66.0,
+    270.0,
+    67.0,
+    66.0
   ],
   "group_b_runs_ms": [
-    73.0,
-    71.0,
-    72.0,
     68.0,
-    75.0
+    65.0,
+    78.0,
+    65.0,
+    66.0
   ],
-  "group_a_median_ms": 69.0,
-  "group_b_median_ms": 72.0,
-  "overall_median_ms": 71.5,
-  "relative_group_median_gap_percent": 4.195804195804196,
-  "p95_iqr_ms": 5.5,
-  "p95_min_ms": 68.0,
-  "p95_max_ms": 77.0,
+  "group_a_median_ms": 66.0,
+  "group_b_median_ms": 66.0,
+  "overall_median_ms": 66.0,
+  "relative_group_median_gap_percent": 0.0,
+  "p95_iqr_ms": 2.5,
+  "p95_min_ms": 64.0,
+  "p95_max_ms": 270.0,
   "mann_whitney_p": 1.0,
-  "cliffs_delta": -0.04,
+  "cliffs_delta": 0.04,
   "interpretation": "No statistically detectable A/A difference at alpha=0.05."
 }

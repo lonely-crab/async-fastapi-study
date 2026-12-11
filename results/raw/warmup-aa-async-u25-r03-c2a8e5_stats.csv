@@ -1,0 +1,3 @@
+Type,Name,Request Count,Failure Count,Median Response Time,Average Response Time,Min Response Time,Max Response Time,Average Content Size,Requests/s,Failures/s,50%,66%,75%,80%,90%,95%,98%,99%,99.9%,99.99%,100%
+GET,/benchmark/async,1550,0,54,56.40275929281826,50.81654198875185,97.22312500525732,29.0,386.8943568174186,0.0,54,56,57,58,63,69,81,88,95,97,97
+,Aggregated,1550,0,54,56.40275929281826,50.81654198875185,97.22312500525732,29.0,386.8943568174186,0.0,54,56,57,58,63,69,81,88,95,97,97
